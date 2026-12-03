@@ -36,7 +36,7 @@ const stories = [
   {
     id: "platform",
     title: "Built end to end",
-    body: "A comprehensive platform delivered under a CEO known for being hard to satisfy.",
+    body: "A comprehensive platform delivered from initial scope through launch, with one team accountable end to end.",
   },
   {
     id: "gears",

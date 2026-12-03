@@ -79,7 +79,7 @@ export const buildYourProduct: RoutePageContent = {
     },
     {
       title: "We hold up under pressure.",
-      body: "We built a comprehensive platform end to end for a CEO who is famously hard to satisfy.",
+      body: "We delivered a comprehensive platform from initial scope through launch, with one team accountable end to end.",
     },
     {
       title: "We stand up to technical scrutiny.",
@@ -124,12 +124,12 @@ export const buildYourProduct: RoutePageContent = {
       "/cloud-services",
     ),
     roleTags: [
+      "Project Manager",
+      "Business Analyst",
       "Front-End",
       "Back-End",
       "DevOps",
-      "Business Analyst",
       "QA",
-      "Project Manager",
     ],
   },
   stakes: {

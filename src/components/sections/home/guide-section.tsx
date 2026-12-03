@@ -20,7 +20,7 @@ const proofPoints: Array<{
   },
   {
     title: "We hold up under scrutiny.",
-    body: "One client sent six of their own programmers to evaluate our team before they engaged. Another client’s CEO is famously and self-admittedly hard to satisfy, and we built their platform end to end.",
+    body: "One client sent six of their own programmers to evaluate our team before they engaged. On another engagement, we delivered a comprehensive platform end to end.",
     image: "/images/guide/why-us-quality-scrutiny.svg",
     icon: Search,
   },
